@@ -10,4 +10,16 @@ public class PrimaryController {
     private void switchToSecondary() throws IOException {
         App.setRoot("secondary");
     }
+
+    @FXML
+    private TableView<Person> tableView;
+
+    @FXML
+    private TableColumn<Person, Integer> colId;
+
+    @FXML
+    private TableColumn<Person, String> colName;
+
+    @FXML
+    private TableColumn<Person, String> colEmail;
 }
