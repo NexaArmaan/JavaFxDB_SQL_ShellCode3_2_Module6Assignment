@@ -18,7 +18,7 @@ import java.sql.Statement;
 public class ConnDbOps {
     // Embedded Derby URL with auto-create
     final String MYSQL_SERVER_URL = "jdbc:derby:DBname;create=true";
-    final String DB_URL = "jdbc:derby:DBname;create=true";
+    final String DB_URL = "jdbc:derby:PersonDB;create=true";
 
     
     public  boolean connectToDatabase() {
