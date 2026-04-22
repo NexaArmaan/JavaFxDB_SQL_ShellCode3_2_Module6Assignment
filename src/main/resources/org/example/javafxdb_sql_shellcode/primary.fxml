@@ -7,6 +7,7 @@
 
 <?import javafx.scene.control.TableColumn?>
 <?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
 <VBox alignment="CENTER" spacing="20.0" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.javafxdb_sql_shellcode.PrimaryController">
    <children>
       <Label text="Primary View" />
@@ -22,6 +23,11 @@
          <TableColumn fx:id="colEmail" text="Email" prefWidth="200"/>
       </columns>
    </TableView>
+   <TextField fx:id="nameField" layoutX="50" layoutY="270" promptText="Name"/>
+   <TextField fx:id="emailField" layoutX="200" layoutY="270" promptText="Email"/>
+
+   <Button text="Add" layoutX="400" layoutY="270" onAction="#handleAdd"/>
+   <Button text="Delete" layoutX="450" layoutY="270" onAction="#handleDelete"/>
 </VBox>
 
 
