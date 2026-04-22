@@ -28,6 +28,8 @@
 
    <Button text="Add" layoutX="400" layoutY="270" onAction="#handleAdd"/>
    <Button text="Delete" layoutX="450" layoutY="270" onAction="#handleDelete"/>
+   <Button text="Edit" layoutX="510" layoutY="270" onAction="#handleEdit"/>
+   <Button text="Toggle Theme" layoutX="50" layoutY="320" onAction="#toggleTheme"/>
 </VBox>
 
 
